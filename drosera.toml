@@ -1,0 +1,18 @@
+ethereum_rpc = "https://rpc.hoodi.ethpandaops.io"
+drosera_rpc = "https://relay.hoodi.drosera.io"
+eth_chain_id = 560048
+drosera_address = "0x91cB447BaFc6e0EA0F4Fe056F5a9b1F14bb06e5D"
+
+[traps]
+
+[traps.trading_volume_spike_trap]
+path = "out/TradingVolumeSpikeTrap.sol/TradingVolumeSpikeTrap.json"
+response_contract = "0x56d754F10A5267d8477C0360f1847A1a59Afe5c8"
+response_function = "respondCallback(uint256)"
+cooldown_period_blocks = 33
+min_number_of_operators = 1
+max_number_of_operators = 2
+block_sample_size = 10
+private_trap = true
+whitelist = ["0x7b8E30A31cD1eaFfA2D78bF166E15FB960AB3556"]
+address = "0x1e9D95584D5F3a19C1FF49c51045AD5f6B5A3d29"
